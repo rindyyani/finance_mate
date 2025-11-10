@@ -19,3 +19,14 @@ samples, guidance on mobile development, and a full API reference.
 # finance_mate
 A Flutter personal finance management app
 >>>>>>> d0ab7e49d04f6894c27b5a9dd13a8138162d62c9
+## 📱 Tampilan Antarmuka
+
+Berikut hasil tampilan dari aplikasi **Finance Mate**:
+
+| Halaman | Preview |
+|----------|----------|
+| 🏠 Home | ![Home Screen](assets/images/screens/home1.png) |
+| 🏠 Home | ![Home Screen](assets/images/screens/home2.png) |
+| 🏠 Home | ![Home Screen](assets/images/screens/home3.png) |
+| 👤 Profile | ![Profile Screen](assets/images/screens/profile1.png) |
+| 👤 Profile | ![Profile Screen](assets/images/screens/profile2.png) |
